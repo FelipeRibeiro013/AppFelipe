@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261166088877",
+    "project_id": "appunimes-fed29",
+    "storage_bucket": "appunimes-fed29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261166088877:android:61ed905cf411066d073c24",
+        "android_client_info": {
+          "package_name": "com.example.appfelipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzaX7jflJSMj7QV7_C9nKyBmAPGMYxDFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
